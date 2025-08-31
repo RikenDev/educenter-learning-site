@@ -18,7 +18,7 @@
       <div class="row">
         <div class="col-lg-4 col-sm-8 mb-5 mb-lg-0">
           <!-- logo -->
-          <a class="logo-footer" href="index.html"><img class="img-fluid mb-4" src="images/logo.png" alt="logo"></a>
+          <a class="logo-footer" href="<?php echo esc_url( home_url( '/' ) ); ?>"><img class="img-fluid mb-4" src="<?php echo get_template_directory_uri(); ?>/assets/images/footer-logo.png" alt="logo"></a>
           <ul class="list-unstyled">
             <li class="mb-2">23621 15 Mile Rd #C104, Clinton MI, 48035, New York, USA</li>
             <li class="mb-2">+1 (2) 345 6789</li>
@@ -79,7 +79,7 @@
               var CurrentYear = new Date().getFullYear()
               document.write(CurrentYear)
             </script> 
-            , designed & developed by <a href="https://themefisher.com/" class="text-muted">Themefisher</a>
+            , designed & developed by <a href="https://themefisher.com/" class="text-muted">Riken Patel</a>
           </p>
         </div>
         <div class="col-sm-5 text-sm-right text-center">
